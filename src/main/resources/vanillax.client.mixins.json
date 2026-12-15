@@ -1,0 +1,53 @@
+{
+	"required": true,
+	"package": "com.vanillax.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractContainerScreenMixin",
+		"AbstractContainerWidgetMixin",
+		"AbstractRecipeBookScreenMixin",
+		"AbstractSelectionListMixin",
+		"AbstractSliderButtonMixin",
+		"AbstractWidgetMixin",
+		"AnvilScreenMixin",
+		"AtmosphericFogEnvironmentMixin",
+		"ClientLevelMixin",
+		"ConsumableMixin",
+		"ControlsScreenMixin",
+		"CreativeModeInventoryScreenMixin",
+		"CreditsAndAttributionScreenMixin",
+		"EditBoxMixin",
+		"EntityHitboxDebugRendererMixin",
+		"FirstPersonHandsAndItemsRendererMixin",
+		"FogRendererMixin",
+		"GuiMixin",
+		"HudMixin",
+		"ItemDisplayWidgetMixin",
+		"KeyboardHandlerMixin",
+		"LivingEntityMixin",
+		"LoomScreenMixin",
+		"MerchantScreenMixin",
+		"MerchantTradeOfferButtonMixin",
+		"MouseHandlerMixin",
+		"OptionsMixin",
+		"OverlayRecipeComponentMixin",
+		"PermanentSprintMixin",
+		"RealmsNotificationMessageEntryMixin",
+		"RecipeBookComponentMixin",
+		"RecipeButtonMixin",
+		"ScreenEffectRendererMixin",
+		"ScreenMixin",
+		"ScreenshotMixin",
+		"SlotWidgetMixin",
+		"StonecutterScreenMixin",
+		"SuspiciousStewEffectsMixin",
+		"TabNavigationBarMixin",
+		"WidgetTooltipHolderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

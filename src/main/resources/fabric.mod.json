@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "vanillax",
+	"version": "${version}",
+	"name": "VanillaX",
+	"description": "A simple client-side mod designed to enhance your Vanilla Minecraft experience.",
+	"authors": [
+		"TacoVN"
+	],
+	"contact": {
+		"homepage": "https://github.com/TacoVN/VanillaX",
+		"sources": "https://github.com/TacoVN/VanillaX",
+		"issues": "https://github.com/TacoVN/VanillaX/issues"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/vanillax/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.vanillax.VanillaXClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "vanillax.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25"
+	}
+}
